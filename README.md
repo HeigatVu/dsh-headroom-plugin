@@ -47,6 +47,9 @@ systemctl --user restart deepseek-harness                  # boot the web profil
 
 The bundle has no runtime npm dependencies; the MCP bridge comes from DSH's own
 `@deepseek-ai/dsh-mcp-client` peer, resolved from the host installation at boot.
+It targets DeepSeek Harness `>=0.2.1-rc.1 <0.3.0` (tested on `0.2.1-rc.3`); the
+manifest declares that in `engines.dsh`, so the boot compatibility gate accepts
+it without a per-plugin exemption.
 
 ## Configuration
 

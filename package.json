@@ -1,6 +1,6 @@
 {
   "name": "@ducvu/dsh-headroom-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Headroom context compression for DeepSeek Harness: from-history compression through the local proxy, plus the Headroom MCP tool surface",
   "icon": "./icon.svg",
   "type": "module",
@@ -34,7 +34,8 @@
     "@deepseek-ai/dsh-mcp-client": ">=0.1.0-rc.6 <0.3"
   },
   "engines": {
-    "node": "^22.19.0 || >=24"
+    "node": "^22.19.0 || >=24",
+    "dsh": ">=0.2.1-rc.1 <0.3.0"
   },
   "keywords": [
     "deepseek-harness",
