@@ -1,4 +1,4 @@
-export const PLUGIN_VERSION = "0.1.1";
+export const PLUGIN_VERSION = "0.1.2";
 
 /**
  * Namespace for the bridged Headroom MCP tools. DSH publishes every MCP tool
